@@ -1,0 +1,5 @@
+# app.yaml
+version: "1"
+
+# Tells Databricks to serve the built static production files
+command: ["npm", "run", "preview", "--", "--port", "$DATABRICKS_APP_PORT", "--host"]
